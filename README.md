@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+Compte créé par 6201ldestroismaisons pour le cours SCI6201 de l'EBSI.
 <!--
 **6201ldestroismaisons/6201ldestroismaisons** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
